@@ -79,7 +79,7 @@
 		"@vitejs/plugin-react": "^4.3.4",
 		"@vitest/ui": "^4.1.12",
 		"ajv": "^8.18.0",
-		"cypress": "^15.9.0",
+		"cypress": "^15.21.2",
 		"cypress-browser-permissions": "^1.1.0",
 		"cypress-mochawesome-reporter": "^3.8.2",
 		"eslint": "^10.0.2",
